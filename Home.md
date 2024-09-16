@@ -9,3 +9,5 @@ During this adjustment period, we will be experimenting with various game mechan
 Stay tuned for announcements about the **pre-launch**, **soft launch**, and **full launch** phases, which will be shared in advance.
 
 Feel free to contribute to this wiki and help shape the future of *Dungeon Mastr*!
+
+For more information on in-game currency and coins, [check out the money page](money).
