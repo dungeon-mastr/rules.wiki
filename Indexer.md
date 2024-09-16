@@ -1,4 +1,3 @@
-```md
 # Indexer
 
 The *Dungeon Mastr* indexer is a core part of the decentralized infrastructure that allows anyone to track the game world in real-time. By running your own indexer, you can observe the entire game state, including character creation, combat outcomes, and transactions related to in-game events. The indexer continuously monitors the **Bitcoin Testnet4 blockchain** and processes relevant transactions, ensuring transparency and verifiability of the game.
