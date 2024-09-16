@@ -1,11 +1,11 @@
-Welcome to the dungeon mastr rules wiki!
+# Welcome to the Dungeon Mastr Rules Wiki!
 
-The game mechanics and technical details will be described here, then promoted to the main repos.
+Here you'll find detailed descriptions of the game mechanics and technical information for *Dungeon Mastr*. These rules will evolve here before being promoted to the main repositories.
 
-The game will be recorded on bitcoin testnet4 ... as of writing the current block is : 45246
+The game is recorded on the **Bitcoin Testnet4** blockchain. As of this writing, the current block is: **45246**.
 
-At least during this adjustment period we will be experimenting with the mechnics
+During this adjustment period, we will be experimenting with various game mechanics to refine the system.
 
-Pre launch, then soft launch, then full launch will be announced in advance.
+Stay tuned for announcements about the **pre-launch**, **soft launch**, and **full launch** phases, which will be shared in advance.
 
-Feel free to contribute to this wiki!
+Feel free to contribute to this wiki and help shape the future of *Dungeon Mastr*!
