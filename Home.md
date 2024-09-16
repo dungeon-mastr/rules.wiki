@@ -15,3 +15,5 @@ For more information on in-game currency and coins, [check out the money page](m
 For more information on users and characters, [check out the characters page](characters).
 
 For more information on combat, [check out the combat page](combat).
+
+[[Roadmap]]
