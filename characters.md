@@ -39,3 +39,6 @@ Start your adventure by generating your first character today, and remember that
 ---
 
 For more information on in-game currency and coins, [check out the money page](money).
+
+
+[[character_mechanics]]
