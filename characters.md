@@ -44,3 +44,5 @@ For more information on in-game currency and coins, [check out the money page](m
 [[character_mechanics]]
 
 [[rolling]]
+
+[[monsters]]
