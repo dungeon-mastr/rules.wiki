@@ -11,3 +11,5 @@ Stay tuned for announcements about the **pre-launch**, **soft launch**, and **fu
 Feel free to contribute to this wiki and help shape the future of *Dungeon Mastr*!
 
 For more information on in-game currency and coins, [check out the money page](money).
+
+For more information on users and characters, [check out the characters page](characters).
