@@ -34,3 +34,5 @@ To convert Testnet Satoshis into in-game coins, follow this simple process:
 The exchange rate or the in-game use of coins can be adjusted every **2016 blocks** (~two weeks) based on community feedback and game balance needs. Keep an eye on the rules for upcoming updates that might impact the value or use of your coins.
 
 By using Testnet Satoshis as the backbone of the economy, *Dungeon Mastr* ensures that all players can enjoy a fair, transparent, and exciting in-game financial system.
+
+[[money_mechanics]]
