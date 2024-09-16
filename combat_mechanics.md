@@ -1,4 +1,3 @@
-```md
 # Combat Mechanics in Dungeon Mastr
 
 In *Dungeon Mastr*, combat is driven by **blockchain-based entropy**, ensuring that every battle outcome is fair, transparent, and verifiable. The combat mechanics are inspired by **Advanced Dungeons & Dragons (AD&D)** but are enhanced by using the **Bitcoin Testnet4 blockchain** to provide randomness and determinism. This page explains how combat works, how transaction hashes are used to generate entropy, and how additional entropy is derived from **SHA-256** hashing if needed.
