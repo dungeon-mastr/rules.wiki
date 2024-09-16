@@ -93,3 +93,4 @@ Combat in *Dungeon Mastr* is a dynamic and engaging system that leverages the fa
 For more details on how characters interact with the game, [visit the characters page](characters).
 
 [[combat_mechanics]]
+[[hitpoints]]
