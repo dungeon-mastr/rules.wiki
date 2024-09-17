@@ -1,5 +1,7 @@
 # Roadmap
 
+`version 0.0.1` is considered testing, all players can be reset, version 0.1 will be considered the first playable version
+
 ## Dungeon Mastr Development Roadmap
 
 *Dungeon Mastr* is an exciting new project that blends classic tabletop role-playing with cutting-edge blockchain technology. Our development roadmap will take the game from its current **design phase** through to full launch, with multiple phases to ensure the system is robust and engaging.
